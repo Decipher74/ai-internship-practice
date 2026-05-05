@@ -1,22 +1,22 @@
 
 #this is comment
 
-um1 = int(input("Enter the first number: "))
-num2 = int(input("Enter the second number: "))
-operation = input(Enter the required operation: )
+num1 = float(input("Enter the first number: "))
+operation = input("Enter the required operation: ")
+num2 = float(input("Enter the second number: "))
 
-if operation == +:
+
+if operation == "+":
     print(num1 + num2)
 
-elseif operation == -:
+elif operation == "-":
     print(num1 - num2)
 
-elseif operation == *:
+elif operation == "*":
     print(num1 * num2)
 
-elseif operation == \:
-    print(num1 \ num2)
+elif operation == "/":
+    print(num1 / num2)
 
-elseif:
+else:
     print("Kindly input valid operation")
-
